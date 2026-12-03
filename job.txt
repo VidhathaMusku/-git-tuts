@@ -1,6 +1,1 @@
-<<<<<<< HEAD
-Hii
-=======
-Hii
-Hlo
->>>>>>> ef35b606782ad78daba404b580c0d87e80ff356e
+Hiii
