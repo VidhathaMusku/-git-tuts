@@ -1,6 +1,2 @@
-<<<<<<< HEAD
 Hii
 Hii
-=======
-Hiii
->>>>>>> b8028a393694a691d12e546326d8cad3ee4cddde
